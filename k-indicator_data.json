@@ -172,15 +172,6 @@
             "source_kr": "한국교육개발원, 교육기본통계"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "63.15",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "76.05",
@@ -372,15 +363,6 @@
             "source_kr": "한국교육개발원, 교육기본통계"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "65.72",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "75.68",
@@ -563,15 +545,6 @@
             "source_kr": "한국교육개발원, 교육기본통계"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "67.53",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "75.47",
@@ -752,15 +725,6 @@
             "category_kr": "교육,노동",
             "source_en": "Korean Educational Development Institute, Statistics of Education",
             "source_kr": "한국교육개발원, 교육기본통계"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "69.91",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -961,15 +925,6 @@
             "category_kr": "교육,노동",
             "source_en": "Korean Educational Development Institute, Statistics of Education",
             "source_kr": "한국교육개발원, 교육기본통계"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "72.42",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -1181,15 +1136,6 @@
             "source_kr": "한국교육개발원, 교육기본통계"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "74.41",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "83.53",
@@ -1397,15 +1343,6 @@
             "category_kr": "교육,노동",
             "source_en": "Korean Educational Development Institute, Statistics of Education",
             "source_kr": "한국교육개발원, 교육기본통계"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "76.08",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -1644,15 +1581,6 @@
             "source_kr": "한국교육개발원, 교육기본통계"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "78.01",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "85.50",
@@ -1887,15 +1815,6 @@
             "category_kr": "교육,노동",
             "source_en": "Korean Educational Development Institute, Statistics of Education",
             "source_kr": "한국교육개발원, 교육기본통계"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "81.66",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -2150,15 +2069,6 @@
             "category_kr": "교육,노동",
             "source_en": "Korean Educational Development Institute, Statistics of Education",
             "source_kr": "한국교육개발원, 교육기본통계"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "83.91",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -2422,15 +2332,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "86.37",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -2714,15 +2615,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "89.85",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "102.60",
@@ -3002,15 +2894,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "91.81",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -3303,15 +3186,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "93.01",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "101.66",
@@ -3591,15 +3465,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "94.20",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -3946,15 +3811,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "94.86",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "97.06",
@@ -4288,15 +4144,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "95.78",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -4661,15 +4508,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "97.64",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "98.58",
@@ -5012,15 +4850,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "99.09",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -5374,15 +5203,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "99.47",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -5747,15 +5567,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "100.00",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "100.00",
@@ -6116,15 +5927,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "102.50",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
@@ -6489,15 +6291,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "107.72",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "115.29",
@@ -6860,15 +6653,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "111.59",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "117.11",
@@ -7213,15 +6997,6 @@
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
         },
         {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "114.18",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
-        },
-        {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
             "name_kr": "생산자물가조사 (2020=100)",
             "value": "119.08",
@@ -7546,15 +7321,6 @@
             "category_kr": "소득,소비,자산",
             "source_en": "Statistics Korea, Bank of Korea, Financial Supervisory Service, Survey of Household Finances and Living Conditions",
             "source_kr": "통계청, 한국은행, 금융감독원, 가계금융복지조"
-        },
-        {
-            "name_en": "CPI (2020*100)",
-            "name_kr": "소비자물가조사 (2020=100)",
-            "value": "116.61",
-            "category_en": "Income, Consumption & Assets",
-            "category_kr": "소득,소비,자산",
-            "source_en": "Statistics Korea, Consumer Price Survey (Index)",
-            "source_kr": "통계청, 소비자물가조사"
         },
         {
             "name_en": "Producer Price Indices (Basic Groups) (2020=100)",
